@@ -10,6 +10,9 @@ Ya que tengas instalado `cookiecutter` puedes crear un nuevo proyecto ejecutando
 cookiecutter gh:tacos-de-datos/cookiecutter-analisis-de-datos
 ```
 
+| Nota: Este código clona la plantilla a una carpeta `.cookiecutter/` donde tendrás todas tus plantillas. Así que puedes utilizar `cookiecutter cookiecutter-analisis-de-datos` desde entonces en adelante |
+|:--- |
+
 Esto creará un proyecto con la siguiente estructura:
 
 ```
