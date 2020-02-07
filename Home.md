@@ -37,7 +37,7 @@ Esto creará un proyecto con la siguiente estructura:
     └── visualizaciones <- Scripts para la visualización de sus resultados, por ejemplo, matplotlib, ggplot2, bokeh, altair.
 ```
 
-## Modificiaciones
+## Modificaciones
 Una de las modificaciones más comunes es el agregar tus datos a tu repositorio git. Por defecto el archivo `.gitignore` incluye el siguiente pedacito de código:
 ```shell
 /datos/externos
